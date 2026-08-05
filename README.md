@@ -22,6 +22,10 @@ When both **Minsc** and **Wilson** are in the party, Boo will pipe up in various
 - Supports BG2:EE / EET
 - Doesn't touch quests, items — shouldn't conflict with other banter/dialogue mods
 
+## On Multilingual Translation
+
+- As my native language is Chinese, all other languages have been translated with the assistance of AI. If you encounter any text-related issues while playing, please do not hesitate to let me know. Contributions and help with translations into other languages are greatly appreciated.
+
 ## Notes
 
 - Banters only trigger when **both Minsc and Wilson are in the party**
