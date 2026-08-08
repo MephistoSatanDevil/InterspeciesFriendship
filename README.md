@@ -32,5 +32,4 @@ When both **Minsc** and **Wilson** are in the party, Boo will pipe up in various
 
 ---
 
-*Boo: "Squeak squeak squeak."*
-*Wilson:* (stoic bear nod)
+*A bear that squeaks. A hamster that roars.*
