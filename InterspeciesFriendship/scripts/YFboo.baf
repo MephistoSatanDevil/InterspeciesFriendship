@@ -14,7 +14,7 @@ END
 
 //Start dialogue trigger for Suldanessellar talk
 IF
-	Global("YFWilsonBooSuldanessellarTalk","GLOBAL",2)
+	Global("YFWilsonBooSuldanTalk","GLOBAL",2)
 THEN
 	RESPONSE #100
 	StartDialogNoSet(Player1)
