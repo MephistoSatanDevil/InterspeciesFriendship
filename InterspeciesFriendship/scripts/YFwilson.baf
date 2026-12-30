@@ -1,9 +1,9 @@
 //First Wislon-Boo Friendship Timer
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	InParty("WILSON")
 	InParty("MINSC")
 	PartyHasItem("MISC84")
-	!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
 	OR(6)
 		Global("YFWilsonBooTalks","GLOBAL",0) //第一次对话，威尔逊发起
@@ -20,13 +20,12 @@ END
 
 //First Trigger if Party in Battle- No 1st Timer
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	InParty("WILSON")
 	InParty("MINSC")
 	PartyHasItem("MISC84")
-	!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
-	OR(1)
-		Global("YFWilsonBooTalks","GLOBAL",20) //第六次对话，战斗过后，威尔逊发起
+	Global("YFWilsonBooTalks","GLOBAL",20) //第六次对话，战斗过后，威尔逊发起
 	ActuallyInCombat()
 THEN
 	RESPONSE #100
@@ -35,6 +34,7 @@ END
 
 //Second Timer if normal trigger requirements
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalTimerExpired("YFWilsonBooTimer","GLOBAL")
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
 	OR(4)
@@ -42,7 +42,6 @@ IF
 		Global("YFWilsonBooTalks","GLOBAL",5)//第二次对话，布布发起
 		Global("YFWilsonBooTalks","GLOBAL",9)//第三次对话，威尔逊发起
 		Global("YFWilsonBooTalks","GLOBAL",17)//第五次对话，布布发起
-	!Global("YFWilsonBoo","GLOBAL",3)
 	InParty("WILSON")
 	InParty("MINSC")
 	PartyHasItem("MISC84")
@@ -54,11 +53,10 @@ END
 
 //2nd Trigger if Party Battled- No 2nd Timer
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalTimerExpired("YFWilsonBooTimer","GLOBAL")
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
-	OR(1)
-		Global("YFWilsonBooTalks","GLOBAL",21) //第六次对话，战斗过后，威尔逊发起
-	!Global("YFWilsonBoo","GLOBAL",3)
+	Global("YFWilsonBooTalks","GLOBAL",21) //第六次对话，战斗过后，威尔逊发起
 	InParty("WILSON")
 	InParty("MINSC")
 	PartyHasItem("MISC84")
@@ -70,6 +68,7 @@ END
 
 //3rd Trigger Create Boo
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalTimerExpired("YFWilsonBooTimer","GLOBAL")
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
 	OR(7)
@@ -80,7 +79,6 @@ IF
 		Global("YFWilsonBooTalks","GLOBAL",18)//第五次对话，布布发起
 		Global("YFWilsonBooTalks","GLOBAL",22)//第六次对话，战斗过后，威尔逊发起
 		Global("YFWilsonBooTalks","GLOBAL",26)//第七次对话，团队休息时，布布发起
-	!Global("YFWilsonBoo","GLOBAL",3)
 	IfValidForPartyDialogue("WILSON")
 	IfValidForPartyDialogue("MINSC")
 	CombatCounter(0)
@@ -88,6 +86,27 @@ THEN
 	RESPONSE #100
 	CreateCreature("Boo",[-1.-1],0)
 	IncrementGlobal("YFWilsonBooTalks","GLOBAL",1)
+END
+
+//Boo was left behind (for example the party changed area before the talk began): bring him back
+IF
+	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
+	InParty("WILSON")
+	IfValidForPartyDialogue("WILSON")
+	IfValidForPartyDialogue("MINSC")
+	!InMyArea("Boo")
+	CombatCounter(0)
+	OR(7)
+		Global("YFWilsonBooTalks","GLOBAL",3)
+		Global("YFWilsonBooTalks","GLOBAL",7)
+		Global("YFWilsonBooTalks","GLOBAL",11)
+		Global("YFWilsonBooTalks","GLOBAL",15)
+		Global("YFWilsonBooTalks","GLOBAL",19)
+		Global("YFWilsonBooTalks","GLOBAL",23)
+		Global("YFWilsonBooTalks","GLOBAL",27)
+THEN
+	RESPONSE #100
+	CreateCreature("Boo",[-1.-1],0)
 END
 
 //Dialogue Start Trigger if Wilson talks first (if Boo speaks first it's in Boo.baf)
@@ -106,11 +125,11 @@ END
 
 //Suldanessellar talk. Dialogue start in Boo
 IF
+	//!Global("YFWilsonBoo","GLOBAL",3)
 	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
 	InParty("WILSON")
 	InParty("MINSC")
 	PartyHasItem("MISC84")
-	!Global("YFWilsonBoo","GLOBAL",3)
 	AreaCheck("AR2800") //Suldanessellar
 	Global("YFWilsonBooSuldanTalk","GLOBAL",0)
 THEN
@@ -130,4 +149,17 @@ THEN
 	RESPONSE #100
 		CreateCreature("Boo",[-1.-1],0)
 		SetGlobal("YFWilsonBooSuldanTalk","GLOBAL",2)
+END
+
+//Same rescue for the Suldanessellar talk
+IF
+	GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)
+	Global("YFWilsonBooSuldanTalk","GLOBAL",2)
+	IfValidForPartyDialogue("WILSON")
+	IfValidForPartyDialogue("MINSC")
+	!InMyArea("Boo")
+	CombatCounter(0)
+THEN
+	RESPONSE #100
+	CreateCreature("Boo",[-1.-1],0)
 END

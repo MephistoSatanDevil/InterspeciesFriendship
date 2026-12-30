@@ -1,7 +1,7 @@
 
 //1st Wilson-Boo Friendship Talk
 CHAIN IF WEIGHT #-1 ~Global("YFWilsonBooTalks","GLOBAL",3) !GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)~ THEN WILSO25J YFWilsonBooFriendshipTalk1
-	@0 DO ~SetGlobal("YFWilsonBooTalks","GLOBAL",4) SetGlobal("YFWilsonBoo","GLOBAL",1)~
+	@0 DO ~SetGlobal("YFWilsonBooTalks","GLOBAL",4)~ //SetGlobal("YFWilsonBoo","GLOBAL",1)
 == BOO @1
 	= @2
 == WILSO25J @3
@@ -95,7 +95,7 @@ EXIT
 
 //7th Wilson-Boo Friendship Talk
 CHAIN IF WEIGHT #-1 ~Global("YFWilsonBooTalks","GLOBAL",27) !GlobalLT("chapter","GLOBAL",%bg2_chapter_8%)~ THEN BOO YFWilsonBooFriendshipTalk7
-	@68 DO ~SetGlobal("YFWilsonBooTalks","GLOBAL",28) SetGlobal("YFWilsonBoo","GLOBAL",2)~
+	@68 DO ~SetGlobal("YFWilsonBooTalks","GLOBAL",28)~ //SetGlobal("YFWilsonBoo","GLOBAL",2)
 == WILSO25J @69 
 == BOO @70
 == WILSO25J @71 
@@ -105,5 +105,5 @@ CHAIN IF WEIGHT #-1 ~Global("YFWilsonBooTalks","GLOBAL",27) !GlobalLT("chapter",
 == WILSO25J @75 
 == BOO @76
 == Minsc25J @77
-== WILSO25J @78 DO ~ SetGlobal("YFWilsonBoo","GLOBAL",3) ActionOverride("Boo",DestroySelf()) SmallWait(4) RestParty()~
+== WILSO25J @78 DO ~ActionOverride("Boo",DestroySelf()) SmallWait(4) RestParty()~ //SetGlobal("YFWilsonBoo","GLOBAL",3)
 EXIT

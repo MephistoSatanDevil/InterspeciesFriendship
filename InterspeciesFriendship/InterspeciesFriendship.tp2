@@ -2,7 +2,7 @@ BACKUP ~InterspeciesFriendship/backup~
 
 AUTHOR ~Mephisto Satan Devil~
 
-VERSION ~Version 1.0.0~
+VERSION ~Version 1.0.1~
 
 README ~InterspeciesFriendship/readme.md~ //This gives people the option of opening the readme
 
@@ -30,6 +30,7 @@ LANGUAGE ~Russian~ ~russian~ ~InterspeciesFriendship/translations/russian/setup.
 LANGUAGE ~French~ ~french~ ~InterspeciesFriendship/translations/french/setup.tra~
 		 
 BEGIN @1 /*~Interspecies Friendship~*/        //Any text written after Begin will appear as XXX in the Weidu install: Install XXX?
+	REQUIRE_PREDICATE GAME_IS ~bg2ee eet~ @160
 	FORBID_COMPONENT ~EET_end.tp2~ ~0~ @53
 	FORBID_COMPONENT ~EET_end.tp2~ ~1~ @53
 	
@@ -62,7 +63,9 @@ END
 COPY_EXISTING ~Wilson13.cre~ ~override~ // Wilson version summoned by Fate Spirit in new ToB game (this version will NOT be summoned in EET if Wilson was with the party in SoA)
   WRITE_EVALUATED_ASCII DIALOG          ~WILSON25~ #8
   WRITE_EVALUATED_ASCII SCRIPT_OVERRIDE ~WILSON25~ #8
-  ADD_CRE_ITEM ~L#wilroc~ #1 #0 #0 ~identified~ ~qitem~ // missed quest reward from SoA
+  PATCH_IF INDEX_BUFFER (CASE_INSENSITIVE ~L#wilroc~) < 0 BEGIN //another mod may have added it already
+    ADD_CRE_ITEM ~L#wilroc~ #1 #0 #0 ~identified~ ~qitem~
+  END // missed quest reward from SoA
   
  
 //Code to give Boo proper dialogue files, courtesy of LavaDelVortel so our mods don't conflict
