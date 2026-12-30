@@ -92,6 +92,7 @@ PRINT @153
 //dialogue files
 COMPILE EVALUATE_BUFFER ~InterspeciesFriendship/dialogues/YFWilsonboo.d~
 COMPILE EVALUATE_BUFFER ~InterspeciesFriendship/dialogues/YFWilsonbooInterjections.d~
+COMPILE EVALUATE_BUFFER ~InterspeciesFriendship/dialogues/YFWilsonbootob.d~ USING ~InterspeciesFriendship/translations/%s/YFWilsonBoo.tra~ //same text as SoA
 
 //Script Files
 EXTEND_BOTTOM ~boo.bcs~ ~InterspeciesFriendship/scripts/YFboo.baf~ EVALUATE_BUFFER
