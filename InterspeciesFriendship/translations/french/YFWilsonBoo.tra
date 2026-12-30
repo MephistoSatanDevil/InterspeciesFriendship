@@ -18,7 +18,7 @@
 @14 /*Bouh*/ = ~Squeek squeek *Comme effrayé par la voix de Wilson, Bouh hérisse soudainement son pelage.*~
 @15 /*Wilson*/ = ~Houffe *Wilson renifle, un coin de sa bouche semble tressaillir, laissant entrevoir sa canine.*~
 @16 /*Bouh*/ = ~*Bouh s'approche lentement de quelques pas, son petit nez hume l'air, ses moustaches tendues vers l'avant, sa queue légèrement dressée, ses oreilles droites.*~
-@17 /*Wilson*/ = ~*Aouuh* Il regarde Bouh, son regard est complexe, sa tête massive s'incline légèrement, il pousse un long hurlement dont l'haleine chaude fait plier les moustaches de Bouh vers l'arrière.*~
+@17 /*Wilson*/ = ~*Aouuh* Il regarde Bouh, son regard est complexe, sa tête massive s'incline légèrement, il pousse un long hurlement dont l'haleine chaude fait plier les moustaches de Bouh vers l'arrière.~
 @18 /*Bouh*/ = ~*Bouh sursaute, mais se reprend vite, ses oreilles se dressent, ses petites pattes essuient son museau, ses moustaches s'enroulent légèrement de curiosité.*~
 @19 /*Wilson*/ = ~*Ses griffes jouent avec un caillou au sol, il grogne, sa lourde patte frappant le sol avec force* Aargh.~
 @20 /*Bouh*/ = ~*Pensif, il se gratte le museau de ses petites pattes, ses moustaches frémissent légèrement* Squeek squeek squeek.~
@@ -86,7 +86,7 @@
 @72 /*Bouh*/ = ~*Bouh s'abaisse et fait deux tours sur le sommet de la tête de Wilson, comme s'il cherchait quelque chose.* Grou grou.~
 @73 /*Wilson*/ = ~*Les oreilles de Wilson frémissent doucement, laissant le petit animal tourner sur sa tête.* Grrr grrr.~
 @74 /*Bouh*/ = ~*Bouh s'arrête un instant et commence à lisser le pelage de Wilson* Squeek squeek squeek.~
-@75 /*Wilson*/ = ~Grogne* Aouuuh.~
+@75 /*Wilson*/ = ~*Grogne* Aouuuh.~
 @76 /*Bouh*/ = ~*Bouh s'arrête, retire les poils de garde mêlés aux poils de sous-poil qu'il a saisis entre ses pattes avant, et commence à les fourrer dans sa bouche. Il semble très satisfait de ces poils ; la poche de Minsk abritera bientôt un nid de hamster en fourrure d'ours.*~
 @77 /*Minsc*/ = ~*Rêvant* Bouh... Minsk... meilleurs compagnons... ensemble...~
 @78 /*Wilson*/ = ~*Wilson, indifférent au petit qui lui arrache des poils sur la tête, souffle longuement.* Hum...~

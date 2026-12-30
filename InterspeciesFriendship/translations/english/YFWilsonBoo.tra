@@ -4,7 +4,7 @@
 @2 /*Boo*/ = ~*Boo probably thinks his voice is too small, so he musters his courage to crawl out of the backpack and takes a few steps closer to Wilson* Squeak squeak squeak?~ [AMB_E45A]
 @3 /*Wilson*/ = ~Grumble, huh? *Wilson looks around in confusion, and finally spots the little hamster hiding in the corner*~
 @4 /*Boo*/ = ~*Boo's whiskers quiver as he gazes at the massive creature before him, ready to flee at any moment* Squeak squeak~
-@5 /*Wilson*/ = ~*Hmph* Wilson sniffs, lowering his heavy head, his amber eyes glinting in the firelight, a low rumble emanating from his throat as he bares half of his yellowed fangs*~
+@5 /*Wilson*/ = ~*Hmph* Wilson sniffs, lowering his heavy head, his amber eyes glinting in the firelight, a low rumble emanating from his throat as he bares half of his yellowed fangs.~
 @6 /*Boo*/ = ~Squeak squeak... squeak squeak. *Boo squeaks twice more, then looks at Wilson, his tail pressed tightly against his body, his whiskers trembling slightly with tension*~
 @7 /*Boo*/ = ~Squeak—*Boo seems a little embarrassed, licks his front paws, and begins grooming his fur. There are still bits of nut shell stuck to his coat from the backpack.*~
 @8 /*Wilson*/ = ~Hmm, oww... *Wilson takes a deep breath, sneezes, and his paws unconsciously scratch at the ground, leaving several deep claw marks, his thick back rising and falling slightly*~
@@ -18,7 +18,7 @@
 @14 /*Boo*/ = ~Squeak squeak* As if startled by Wilson's voice, Boo's fur suddenly stands on end*~
 @15 /*Wilson*/ = ~Huff* Wilson sniffs, the corner of his mouth seeming to twitch, baring half a fang*~
 @16 /*Boo*/ = ~*Boo slowly moves a few steps closer, his little nose sniffing the air, his whiskers reaching forward, his tail lifting slightly, his ears standing straight up*~
-@17 /*Wilson*/ = ~*Arooo* Looks at Boo with a complex gaze, his heavy head lowering slightly as he lets out a long howl, the warm breath from his snout blowing Boo's whiskers backward*~
+@17 /*Wilson*/ = ~*Arooo* Looks at Boo with a complex gaze, his heavy head lowering slightly as he lets out a long howl, the warm breath from his snout blowing Boo's whiskers backward.~
 @18 /*Boo*/ = ~*Boo is startled, but quickly regains his composure, his ears perking up, his little paws wiping his face, his whiskers curling slightly with curiosity*~
 @19 /*Wilson*/ = ~*His paws paw at the pebbles on the ground, a low growl rumbling from his throat, his thick foot stomping heavily on the earth* Oww.~
 @20 /*Boo*/ = ~*Thoughtfully, his little paws scratch his face, his whiskers trembling slightly* Squeak squeak squeak.~
@@ -61,7 +61,7 @@
 @51 /*Wilson*/ = ~*Wilson is calm, his ears standing straight up* Arooo—~ [OH87168]
 @52 /*Boo*/ = ~*His little paws gesturing* Squeak squeak squeak.~
 @53 /*Wilson*/ = ~*Wilson lets out a low growl, his paw slamming heavily on the ground* Arooo.~
-@54 /*Boo*/ = ~Chirp chirp. *Boo freezes for a moment, then quickly starts squeaking.* Squeak squeak squeak*~
+@54 /*Boo*/ = ~Chirp chirp. *Boo freezes for a moment, then quickly starts squeaking.* Squeak squeak squeak.~
 @55 /*Wilson*/ = ~*Wilson is silent for a moment, then rumbles with a hint of hesitation* Grumble grumble.~
 @56 /*Boo*/ = ~*Boo tilts his head, staring at Wilson, then spins in two circles, stands up, and looks toward Minsc* Squeak squeak squeak.~
 @57 /*Minsc*/ = ~Boo! Boo! Minsc needs the warmth in his pocket! Where are you?! Minsc can't smell you!—Boo! Come back!~
@@ -86,7 +86,7 @@
 @72 /*Boo*/ = ~*Boo spins in two circles on top of Wilson's head, as if searching for a nest to sleep in* Coo coo.~
 @73 /*Wilson*/ = ~*Wilson's ears twitch gently, allowing the little creature to spin around on his head* Grumble grumble.~
 @74 /*Boo*/ = ~*Boo pauses for a moment, then begins to groom Wilson's fur* Squeak squeak squeak.~
-@75 /*Wilson*/ = ~Low growl* Arooo.~
+@75 /*Wilson*/ = ~*Low growl* Arooo.~
 @76 /*Boo*/ = ~*Boo pauses, picks out the guard hairs mixed in with the undercoat he's gathered from Wilson's fur with his front paws, and starts stuffing them into his mouth.*~
 @77 /*Minsc*/ = ~*Sleep-talking* Boo... Wilson... Minsc... best companions... together... go home...~
 @78 /*Wilson*/ = ~*Wilson is utterly indifferent to the little fellow plucking his fur on top of his head, letting out a long sigh.* Hmph...~
