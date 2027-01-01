@@ -78,9 +78,7 @@ ACTION_IF NOT (FILE_EXISTS_IN_GAME ~BOO.dlg~) THEN BEGIN
 
 BUT_ONLY_IF_IT_CHANGES 
 //Dialogue Files
-   ACTION_IF NOT (FILE_EXISTS_IN_GAME ~BOO.dlg~) THEN BEGIN
    COMPILE ~InterspeciesFriendship/dialogues/BOOFix.d~
-  END
 END
 
 COPY_EXISTING ~Boo.cre~ ~override~ 
